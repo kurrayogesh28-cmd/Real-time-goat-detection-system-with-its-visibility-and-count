@@ -7,7 +7,7 @@ Install first:
 
 Press 'q' in the video window to quit.
 """
-
+import os
 import threading
 import time
 from collections import Counter, defaultdict
@@ -33,8 +33,8 @@ MISSING_AFTER_SECONDS = 30
 REPORT_EVERY_SECONDS = 600      # periodic report to phone (10 minutes)
 ALERT_COOLDOWN = 300            # min gap between "missing goat" alerts
 
-BOT_TOKEN = "9038891680:AAHFMx0Mab1khYY1_sZqSO3Q600fV8Wpck0"
-CHAT_ID = "5028922781"
+BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+CHAT_ID = "8644653500"
 # --------------------------------------------------------
 
 
